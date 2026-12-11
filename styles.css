@@ -358,7 +358,6 @@ figure.robot__img { margin: 0; padding: 0; overflow: hidden; }
   transition: border-color 0.2s, color 0.2s;
 }
 .sponsors .panel:hover { border-color: var(--gold); color: #fff; }
-.sponsors img { max-height: 70px; width: auto; }
 .sponsor { padding: 0; }
 .sponsor a {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.6rem;
@@ -366,6 +365,14 @@ figure.robot__img { margin: 0; padding: 0; overflow: hidden; }
   color: inherit; text-decoration: none;
 }
 .sponsor__name { font-size: 1.05rem; line-height: 1.3; }
+.sponsor__logo {
+  height: 84px; width: 100%; max-width: 260px; object-fit: contain;
+  filter: brightness(0) invert(0.92); opacity: 0.85;
+  transition: filter 0.2s, opacity 0.2s;
+}
+.sponsor a:hover .sponsor__logo, .sponsor a:focus-visible .sponsor__logo {
+  opacity: 1; filter: brightness(0) invert(1) drop-shadow(0 0 8px rgba(242, 194, 0, 0.7));
+}
 .sponsor__tier {
   font-family: var(--font-mono); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.15em;
   color: #ff8a2a; border: 1px solid rgba(255, 138, 42, 0.5); padding: 0 0.45rem;
