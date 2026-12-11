@@ -259,6 +259,9 @@ h3 { font-size: 1.1rem; color: var(--gold); text-transform: uppercase; }
     repeating-linear-gradient(45deg, rgba(242,194,0,0.05) 0 12px, transparent 12px 24px),
     var(--panel);
 }
+figure.robot__img { margin: 0; padding: 0; overflow: hidden; }
+.robot__img::before { z-index: 1; }
+.robot__img img { display: block; width: 100%; height: 100%; min-height: 300px; object-fit: cover; object-position: 45% 60%; }
 .robot__spec h3 { color: #fff; }
 .robot__spec dl { margin: 0; }
 .robot__spec dl > div {
