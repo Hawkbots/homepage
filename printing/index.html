@@ -10,19 +10,18 @@
   <link rel="apple-touch-icon" href="../assets/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Share+Tech+Mono&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../styles.css" />
   <link rel="stylesheet" href="printing.css" />
   <script>document.documentElement.classList.add("js");</script>
 </head>
-<body>
+<body class="sleek">
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="scanlines" aria-hidden="true"></div>
 
   <header class="nav">
     <a class="nav__brand" href="#top" aria-label="HawkBots Printing home">
       <img src="../assets/logo.png" alt="" width="40" height="40" />
-      <span>HAWKBOTS<em>//PRINT</em></span>
+      <span>HawkBots <em>Printing</em></span>
     </a>
     <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links">
       <span class="sr-only">Toggle menu</span>
@@ -46,13 +45,13 @@
           <img src="../assets/logo.png" alt="HawkBots logo: a hawk diving through a gear" width="455" height="455" />
         </div>
         <div class="hero__text">
-          <p class="hud-label">&gt; PRINT QUEUE ONLINE_ <span class="blink" aria-hidden="true">█</span></p>
-          <h1 class="glitch hero__title--print" data-text="HAWKBOTS PRINTING">HAWKBOTS PRINTING</h1>
-          <p class="hero__sub">CUSTOM APPAREL // FRC TEAM <strong>#4619</strong></p>
+          <p class="hud-label">FRC Team 4619 · Ocean View High School</p>
+          <h1 class="hero__title--print">HawkBots Printing</h1>
+          <p class="hero__sub">Custom shirts and hoodies, printed by our students</p>
           <p class="hero__tag">Show your HawkBots pride with custom-printed apparel created by our talented students, directly funding STEM education and robotics programs.</p>
           <div class="hero__actions">
-            <a class="btn btn--gold" href="#order">Shop Now</a>
-            <a class="btn btn--red" href="#printing">See What We Print</a>
+            <a class="btn btn--red" href="#order">Shop Now</a>
+            <a class="btn btn--ghost" href="#printing">See What We Print</a>
           </div>
         </div>
       </div>
@@ -60,7 +59,7 @@
 
     <!-- ===== PRINTING ===== -->
     <section id="printing" class="section reveal">
-      <p class="hud-label">// SYS.01 FUNDRAISER</p>
+      <p class="hud-label">Fundraiser</p>
       <h2>Empowering STEM Through Creative Fundraising</h2>
       <div class="about">
         <div class="panel">
@@ -79,7 +78,7 @@
         <li class="panel product">
           <figure class="product__img"><img src="../assets/printing/tees-rack.jpg" width="810" height="1080" loading="lazy" decoding="async" alt="A rack of T-shirts in black, green, orange, gray and white on wooden hangers"></figure>
           <div class="product__body">
-            <p class="tier-card__code">ITEM.01</p>
+            <p class="tier-card__code">Apparel</p>
             <h3>Custom T-Shirts</h3>
             <p>Your design or a HawkBots design, printed locally by our team.</p>
             <a class="btn btn--red" href="#order" data-item="T-shirt">Order a Shirt</a>
@@ -88,7 +87,7 @@
         <li class="panel product">
           <figure class="product__img"><img src="../assets/printing/hoodies-rack.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Sweatshirts in white, black, olive and gray hanging from a metal rail"></figure>
           <div class="product__body">
-            <p class="tier-card__code">ITEM.02</p>
+            <p class="tier-card__code">Apparel</p>
             <h3>Custom Hoodies</h3>
             <p>Stay warm and rep the flock. Send us your idea and we'll print it.</p>
             <a class="btn btn--red" href="#order" data-item="Hoodie">Order a Hoodie</a>
@@ -99,7 +98,7 @@
 
     <!-- ===== HOW IT WORKS ===== -->
     <section id="how" class="section reveal">
-      <p class="hud-label">// SYS.02 PROCESS</p>
+      <p class="hud-label">Process</p>
       <h2>How It Works</h2>
       <ol class="steps">
         <li class="panel step">
@@ -122,7 +121,7 @@
 
     <!-- ===== ABOUT ===== -->
     <section id="about" class="section reveal">
-      <p class="hud-label">// SYS.03 ABOUT</p>
+      <p class="hud-label">About</p>
       <h2>About the HawkBots</h2>
       <div class="robot">
         <figure class="panel robot__img">
@@ -133,14 +132,14 @@
           <p>The HawkBots are the robotics team of <strong>Ocean View High School</strong> in Huntington Beach, CA. We were founded in 2013 and compete in the <em>FIRST</em> Robotics Competition as Team 4619.</p>
           <p>Our best competition performance came in 2017, when we ranked 5th at the Los Angeles Regional and reached the semifinals as an alliance captain.</p>
           <p>HawkBots Printing is how we fund the robot: every shirt and hoodie helps us build, ship and compete.</p>
-          <p><a class="btn btn--gold" href="../">Visit the Team Site</a></p>
+          <p><a class="btn btn--ghost" href="../">Visit the Team Site</a></p>
         </div>
       </div>
     </section>
 
     <!-- ===== ORDER / CONTACT ===== -->
     <section id="order" class="section reveal">
-      <p class="hud-label">// SYS.04 ORDER</p>
+      <p class="hud-label">Order</p>
       <h2>Get in Touch</h2>
       <p class="lead">Tell us what you'd like printed and we'll get back to you with details.</p>
       <div class="order">
@@ -168,7 +167,7 @@
             <label for="f-msg">Message <span aria-hidden="true">*</span></label>
             <textarea id="f-msg" name="message" rows="5" required placeholder="Sizes, colors, and your design idea. You can attach artwork in the email."></textarea>
           </div>
-          <button class="btn btn--gold" type="submit">Send Request</button>
+          <button class="btn btn--red" type="submit">Send Request</button>
           <p class="muted order__note">Opens your email app with your request filled in.</p>
         </form>
 
@@ -190,7 +189,7 @@
   </main>
 
   <footer class="footer">
-    <p><span class="hud-label">HAWKBOTS PRINTING // FRC 4619</span></p>
+    <p class="footer__brand">HawkBots Printing · FRC Team 4619</p>
     <p>Ocean View High School · Huntington Beach, CA</p>
     <p class="muted">A <a href="https://www.firstinspires.org" target="_blank" rel="noopener"><em>FIRST</em>®</a> Robotics Competition team. <a href="../">Back to the team site</a>.</p>
   </footer>
