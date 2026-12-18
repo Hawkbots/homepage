@@ -12,6 +12,7 @@ Single-page cyberpunk homepage for HawkBots, FIRST Robotics Competition Team 461
 - `styles.css`: the theme. Design tokens are CSS variables in `:root` (`--red`, `--red-neon`, `--gold`, `--cut`, fonts), with colors taken from `assets/logo.png`. The file is split by `/* ---------- Section ---------- */` comments that match the page sections.
 - `script.js`: one IIFE that adds the mobile nav toggle, the scroll reveal and the title glitch.
 - `assets/logo.png`: team logo, also used as the favicon and apple-touch-icon.
+- `printing/`: the HawkBots Printing fundraiser page (`printing/index.html`), linked from `#shop`. It reuses `../styles.css` and `../script.js` and adds its own `printing.css` (products, steps, order form) and `printing.js` (order form that opens a prefilled email; there is no backend). Its photos are in `assets/printing/`.
 
 ## Conventions and cross-file contracts
 

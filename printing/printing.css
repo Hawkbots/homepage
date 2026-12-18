@@ -1,0 +1,56 @@
+/* =========================================================
+   HawkBots Printing additions
+   ========================================================= */
+.hero__title--print { font-size: clamp(2.4rem, 7vw, 5rem); }
+.stat--wide { grid-column: 1 / -1; }
+.stat__label { text-align: center; }
+
+/* Products */
+.products { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.product { padding: 0; display: grid; grid-template-columns: 0.9fr 1fr; overflow: hidden; }
+.product::before { z-index: 1; }
+.product__img { margin: 0; min-height: 280px; }
+.product__img img { width: 100%; height: 100%; object-fit: cover; filter: saturate(0.9) contrast(1.05); }
+.product__body { padding: 1.75rem 1.5rem; display: flex; flex-direction: column; }
+.product__body p:not(.tier-card__code) { flex: 1; }
+.product__body .btn { align-self: flex-start; font-size: 0.8rem; }
+
+/* Steps */
+.steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.step__num {
+  font-family: var(--font-display); font-weight: 900; font-size: 2.4rem; line-height: 1;
+  color: transparent; -webkit-text-stroke: 1px var(--gold); text-shadow: 0 0 14px rgba(242, 194, 0, 0.35);
+  margin: 0 0 0.75rem !important;
+}
+.robot .panel .btn { margin-top: 0.5rem; }
+
+/* Order */
+.order { display: grid; grid-template-columns: 1.5fr 1fr; gap: 1.5rem; margin-top: 2rem; }
+.field { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 1rem; flex: 1; }
+.field-row { display: flex; gap: 1rem; }
+.field label {
+  font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.85rem; color: var(--red-neon);
+}
+.field input, .field select, .field textarea {
+  font: inherit; color: var(--text); background: var(--bg-2);
+  border: 1px solid rgba(242, 194, 0, 0.3); padding: 0.7rem 0.8rem; border-radius: 0;
+}
+.field textarea { resize: vertical; }
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none; border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold), 0 0 14px rgba(242, 194, 0, 0.3);
+}
+.order__form button { border: 0; cursor: pointer; }
+.order__note { font-size: 0.85rem; margin-top: 0.75rem !important; }
+.contact__list { margin: 0; }
+.contact__list > div { padding: 0.6rem 0; border-bottom: 1px dashed rgba(255, 255, 255, 0.12); }
+.contact__list dt { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.1em; color: var(--red-neon); font-size: 0.85rem; }
+.contact__list dd { margin: 0.15rem 0 0; }
+
+@media (max-width: 900px) {
+  .products, .steps, .order { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .product { grid-template-columns: 1fr; }
+  .product__img { min-height: 220px; max-height: 260px; }
+  .field-row { flex-direction: column; gap: 0; }
+}
